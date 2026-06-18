@@ -1,5 +1,11 @@
+import { Button } from "./components/button"
+
 export function App(){
     return  (
-        <h1>Hello World!</h1>
+        <div >
+            <Button onClick={() => alert("Criar")} name="Criar"/>
+            <Button name="Editar"/>
+            <Button name="Excluir"/>
+        </div>
     )
 }
